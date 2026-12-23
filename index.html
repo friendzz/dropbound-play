@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10162a">
+  <meta name="description" content="Baixe Dropbound para Windows. Duelo de artilharia por turnos com cartas e robôs gigantes. Jogue contra a CPU ou com um amigo no mesmo PC.">
+  <meta property="og:title" content="Dropbound • Teste para Windows">
+  <meta property="og:image" content="https://friendzz.github.io/dropbound-play/partida.png">
+  <title>Dropbound • Baixar para Windows</title>
+  <link rel="icon" href="piloto.png" type="image/png">
+  <style>
+    * { box-sizing:border-box }
+    :root { color-scheme:dark; --sky:#5be1ff; --faint:#b4c5e0; --line:#374062; --ink:#090d1b }
+    body { margin:0; color:#f5f6ff; background:radial-gradient(ellipse at 83% 20%, #15385c 0%, transparent 52%),#10162a;
+      font:1rem/1.55 system-ui,sans-serif; min-height:100vh }
+    main { width:min(1160px,89%); margin:auto; padding:clamp(24px,5vh,65px) 0 28px }
+    header,footer,.tag,.download { display:flex; align-items:center; gap:12px }
+    header,footer { justify-content:space-between }
+    header { border-bottom:1px solid var(--line); padding-bottom:20px }
+    .tag,h2,.version { text-transform:uppercase; font:bold .88rem/1.5 Consolas,monospace; letter-spacing:.09em }
+    .tag,.version { color:var(--sky) }
+    img { image-rendering:pixelated }
+    .tag img { width:40px; height:40px; object-fit:contain }
+    .version { color:#ffc467 }
+    .hero { display:grid; grid-template-columns:4fr 6fr; align-items:center; gap:5%; margin:clamp(40px,8vh,112px) 0 }
+    h1,p,figure,h2,h3 { margin:0 }
+    h1 img { display:block; width:100%; max-width:445px }
+    .copy { margin:24px 0 30px; color:#dfebff; font-size:clamp(17px,1.45vw,21px); max-width:39ch }
+    .shot { display:block; width:100%; height:auto; border:3px solid var(--ink); box-shadow:0 0 0 3px #8297be,0 0 0 6px #070e1e,0 16px 0 5px #080f22 }
+    a { color:var(--sky); text-underline-offset:4px }
+    a:hover { color:white }
+    a:focus-visible { outline:3px solid white; outline-offset:6px }
+    .download { padding:15px 26px; justify-content:center; width:fit-content; max-width:100%; text-decoration:none;
+      font-weight:850; background:#ffae40; color:#221623; box-shadow:inset 0 4px #ffe293,0 6px #b95323,0 6px 0 3px var(--ink);
+      font-size:clamp(1rem,1.5vw,1.25rem) }
+    .download:hover { color:#221623; background:#ffc35c; transform:translateY(-2px) }
+    .download:active { transform:translateY(3px) }
+    small { display:block; margin-top:22px; color:var(--faint); font-size:.9rem }
+    h2 { color:var(--sky); border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:24px }
+    ol { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(20px,4vw,64px); padding:0; list-style:none; counter-reset:step }
+    li { counter-increment:step }
+    h3 { font-size:1.13rem; margin-bottom:8px }
+    h3::before { content:'0' counter(step); color:#ffbb60; margin-right:12px; font: bold 1.1rem Consolas,monospace }
+    li b { white-space:nowrap }
+    li p,footer { color:var(--faint) }
+    b { color:#eaf5ff }
+    footer { margin-top:36px; padding-top:20px; border-top:1px solid var(--line); font-size:.87rem; flex-wrap:wrap }
+    footer div { display:flex; gap:20px }
+    @media(max-width:850px) {
+      .hero,ol { grid-template-columns:1fr; gap:34px }
+      main { max-width:640px }
+      .copy { max-width:50ch }
+      .hero { margin:34px 0 48px }
+      ol { gap:22px }
+      .tag,.version { font-size:.77rem }
+      .tag { gap:6px }
+    }
+    @media(max-width:460px) { .download { width:100%; padding:15px 10px } footer { margin-top:24px } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="tag"><img src="piloto.png" alt="">Versão de teste</div>
+      <span class="version">v0.12.0</span>
+    </header>
+    <div class="hero">
+      <div>
+        <h1><img src="logo.png" alt="Dropbound"></h1>
+        <p class="copy">Ajuste a mira, leia o vento e abra uma cratera na ilha do rival. Duele contra a CPU ou com um amigo no mesmo PC.</p>
+        <a class="download" href="https://github.com/friendzz/dropbound-play/releases/download/v0.12.0/Dropbound-0.12.0-win-x64.msi">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M10 1h4v9h5v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h5zM2 17h3v3h14v-3h3v6H2z"/></svg>
+          Baixar para Windows
+        </a>
+        <small>Windows 64 bits &nbsp;·&nbsp; MSI &nbsp;·&nbsp; 61,2 MB</small>
+      </div>
+      <figure><img class="shot" src="partida.png" width="1280" height="720" alt="Na terceira rodada, o piloto mira a 48 graus com as cartas Dual e Escavador na barra."></figure>
+    </div>
+    <section aria-labelledby="inicio">
+      <h2 id="inicio">Primeira partida</h2>
+      <ol>
+        <li><h3>Instale o jogo</h3><p>Abra o arquivo <b>.msi</b> e siga o instalador. Depois, abra o atalho <b>Dropbound</b> na área de trabalho. O jogo já inclui o .NET.</p></li>
+        <li><h3>Escolha o duelo</h3><p>Pressione <b>Enter</b> para enfrentar a CPU ou <b>↓ e Enter</b> para duelar no mesmo PC. Escolha os RIGs com as setas e confirme com <b>Enter</b>.</p></li>
+        <li><h3>Faça o primeiro disparo</h3><p>Ajuste o ângulo com <b>↑ e ↓</b>. No modo <b>Drag</b>, puxe o mouse e solte. A primeira carta chega na rodada 2. Arraste até o piloto para usar.</p></li>
+      </ol>
+    </section>
+    <footer>
+      <span>O instalador ainda não tem assinatura digital. O Windows pode exibir um aviso.</span>
+      <div><a href="https://github.com/friendzz/dropbound-play/releases/download/v0.12.0/Dropbound-0.12.0-win-x64.msi.sha256">SHA-256</a><a href="https://github.com/friendzz/dropbound-play/releases/tag/v0.12.0">Notas da versão</a></div>
+    </footer>
+  </main>
+</body>
+</html>
