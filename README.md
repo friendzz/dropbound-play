@@ -8,6 +8,10 @@ Duelo de artilharia por turnos com cartas e RIGs. Jogue com bots, com outra pess
 
 Quem chega depois usa **Jogar → Entrar em sala**, procura o código e escolhe **Assumir** em um bot vivo do time que quiser. Todos precisam da mesma versão do jogo.
 
+Enquanto espera sua vez, use **↑ e ↓** para mirar e **Tab** para escolher o tiro. Se você for a única pessoa na partida, **Esc** pausa o jogo, inclusive em sala online. Quando um amigo assume um bot, a partida recomeça de onde parou.
+
+Em **Opções**, escolha o perfil gráfico **Leve** ou **Completo** e o limite de FPS. Durante a partida, pressione **F8** para medir o desempenho e de novo para salvar o relatório em `%APPDATA%\Godot\app_userdata\Dropbound\benchmark`.
+
 O instalador inclui o .NET e cria atalhos na área de trabalho e no menu Iniciar. Para remover o jogo, procure por Dropbound nos aplicativos instalados do Windows.
 
 [Versões e arquivos de verificação](https://github.com/friendzz/dropbound-play/releases)
