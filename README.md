@@ -12,7 +12,11 @@ Na sala, escolha seu Titã, a bazuca e a ordem das quatro cartas. O mestre tamb�
 
 No **DRAG**, segure o botão esquerdo e puxe para a direita. A barra recua sozinha. Continue puxando para compensar e solte para atirar.
 
-Enquanto espera sua vez, use **↑ e ↓** para mirar e **Tab** para escolher o tiro. Se você for a única pessoa na partida, **Esc** pausa o jogo, inclusive em sala online. Quando um amigo assume um bot, a partida recomeça de onde parou.
+Enquanto espera sua vez, use **↑ e ↓** para mirar, **← e →** para virar e **Tab** para escolher o tiro. Se você for a única pessoa na partida, **Esc** pausa o jogo, inclusive em sala online. Quando um amigo assume um bot, a partida recomeça de onde parou.
+
+Na sala, escolha o RIG e a arma de cada bot ou deixe em **Sorteio**. No placar final de times, o primeiro lugar vai para quem causou mais dano aos adversários.
+
+**Replays** guarda as últimas 20 partidas concluídas neste PC. Use **Espaço** para pausar, **Tab** para acelerar, **← e →** para pular entre tiros, **R** para reiniciar e **Esc** para voltar à lista.
 
 Com 100% de carga, use **3** ou o botão **RIG** para chamar a máquina. Fora da sua vez, a chamada fica na fila e o RIG chega quando seu turno começa. Repita o comando para desmarcar.
 
