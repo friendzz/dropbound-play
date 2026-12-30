@@ -22,6 +22,8 @@ Com 100% de carga, use **3** ou o botão **RIG** para chamar a máquina. Fora da
 
 A partir da segunda rodada, clique com o botão direito na carta para usá-la em você ou reservar para a próxima vez com itens abertos. Para escolher um aliado, arraste a carta até ele ou até o nome dele na fila. **Backspace** cancela a preparação de carta, RIG e mira.
 
+Se uma partida online parar, o jogo tenta recuperar os comandos que faltam. Use **F9** para ver o ping e o número da partida. **F10** abre os registros das últimas 20 partidas online. Você também pode abrir a pasta pelo menu inicial.
+
 Em **Opções**, escolha o perfil gráfico **Leve** ou **Completo** e o limite de FPS. Durante a partida, pressione **F8** para medir o desempenho e de novo para salvar o relatório em `%APPDATA%\Godot\app_userdata\Dropbound\benchmark`.
 
 O instalador inclui o .NET e cria atalhos na área de trabalho e no menu Iniciar. Para remover o jogo, procure por Dropbound nos aplicativos instalados do Windows.
