@@ -8,6 +8,10 @@ Duelo de artilharia por turnos com cartas e RIGs. Jogue com bots, com outra pess
 
 Quem chega depois usa **Jogar → Entrar em sala**, procura o código e escolhe **Assumir** em um bot vivo do time que quiser. Todos precisam da mesma versão do jogo.
 
+Na sala, escolha seu Titã, a bazuca e a ordem das quatro cartas. O mestre também escolhe o mapa. A **Clássica** lança foguetes e granadas, a **Colmeia** espalha minigranadas e a **Falcão** combina dardo e drone.
+
+No **DRAG**, segure o botão esquerdo e puxe para a direita. A barra recua sozinha. Continue puxando para compensar e solte para atirar.
+
 Enquanto espera sua vez, use **↑ e ↓** para mirar e **Tab** para escolher o tiro. Se você for a única pessoa na partida, **Esc** pausa o jogo, inclusive em sala online. Quando um amigo assume um bot, a partida recomeça de onde parou.
 
 Com 100% de carga, use **3** ou o botão **RIG** para chamar a máquina. Fora da sua vez, a chamada fica na fila e o RIG chega quando seu turno começa. Repita o comando para desmarcar.
